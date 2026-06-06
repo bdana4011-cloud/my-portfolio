@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic document setup for a responsive static portfolio. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cybersecurity and digital forensics portfolio for Dana Bobkova, a UCF graduate focused on cybersecurity engineering and DFIR analysis."
+    />
+    <title>Dana Bobkova | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link improves keyboard accessibility for recruiters and hiring teams. -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky navigation keeps key sections easy to reach while scrolling. -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Dana Bobkova home">
+          <span class="brand-mark">DB</span>
+          <span>Dana Bobkova</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Home hero section introduces the portfolio quickly and confidently. -->
+      <section class="hero section" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Recent UCF Graduate</p>
+          <h1>Dana Bobkova</h1>
+          <p class="hero-title">
+            Cybersecurity Engineer | Digital Forensics | Incident Response
+          </p>
+          <p class="hero-summary">
+            I am building a career in cybersecurity engineering and DFIR, with
+            hands-on experience in forensic imaging, evidence handling, mobile
+            extraction review, and clear technical reporting.
+          </p>
+          <div class="hero-actions" aria-label="Primary portfolio actions">
+            <a class="button primary-button" href="#projects">View Projects</a>
+            <a class="button secondary-button" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Quick profile card gives recruiters fast context without crowding the hero. -->
+        <aside class="hero-card" aria-label="Portfolio highlights">
+          <p class="card-label">Focus Areas</p>
+          <ul>
+            <li>Digital forensics workflows</li>
+            <li>Incident response readiness</li>
+            <li>Evidence integrity and reporting</li>
+          </ul>
+        </aside>
+      </section>
+
+      <!-- About Me section explains background, goals, and professional tone. -->
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Cybersecurity graduate focused on careful, defensible analysis.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="soft-card">
+            <h3>Profile</h3>
+            <p>
+              I recently earned my Master's degree in Digital Forensics and
+              Cyber Security from UCF. My goal is to contribute as a
+              cybersecurity engineer or DFIR analyst, supporting teams with
+              organized investigation habits, strong documentation, and a steady
+              approach to technical problem solving.
+            </p>
+          </article>
+          <article class="soft-card">
+            <h3>How I Work</h3>
+            <p>
+              I value accuracy, chain of custody, repeatable workflows, and
+              communication that helps technical and non-technical stakeholders
+              understand what happened, what matters, and what should happen
+              next.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills section groups tools and programming languages for easy scanning. -->
+      <section class="section pastel-band" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Forensics tools, analysis habits, and programming foundations.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="soft-card">
+            <h3>Digital Forensics Tools</h3>
+            <div class="tag-list">
+              <span>FTK Imager</span>
+              <span>EnCase</span>
+              <span>Magnet AXIOM</span>
+              <span>Autopsy</span>
+              <span>X-Ways</span>
+              <span>WinHex / HxD</span>
+              <span>Cellebrite UFED</span>
+              <span>GrayKey</span>
+              <span>Tableau write blockers</span>
+            </div>
+          </article>
+          <article class="soft-card">
+            <h3>Security Analysis</h3>
+            <div class="tag-list">
+              <span>Wireshark</span>
+              <span>Volatility</span>
+              <span>Forensic imaging</span>
+              <span>Hash verification</span>
+              <span>Chain of custody</span>
+              <span>Forensic reporting</span>
+            </div>
+          </article>
+          <article class="soft-card">
+            <h3>Programming</h3>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Bash</span>
+              <span>Java</span>
+              <span>JavaScript</span>
+              <span>C</span>
+              <span>C++</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects section uses realistic portfolio-safe examples without case details. -->
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work aligned with DFIR and security engineering.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Forensic Imaging Workflow Guide</h3>
+            <p>
+              Documented a repeatable lab workflow for acquisition planning,
+              hashing, verification, notes, and evidence tracking.
+            </p>
+            <div class="tag-list compact">
+              <span>FTK Imager</span>
+              <span>Hashing</span>
+              <span>Documentation</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Memory Analysis Practice Lab</h3>
+            <p>
+              Practiced triage methodology using memory artifacts to identify
+              suspicious processes, network indicators, and timeline clues.
+            </p>
+            <div class="tag-list compact">
+              <span>Volatility</span>
+              <span>DFIR</span>
+              <span>Analysis</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Network Traffic Review</h3>
+            <p>
+              Reviewed packet captures to summarize protocols, identify unusual
+              activity patterns, and communicate findings clearly.
+            </p>
+            <div class="tag-list compact">
+              <span>Wireshark</span>
+              <span>PCAP</span>
+              <span>Reporting</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience section keeps internship details professional and non-sensitive. -->
+      <section class="section pastel-band" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Digital Forensics Unit internship experience.</h2>
+        </div>
+        <article class="timeline-card">
+          <div>
+            <p class="timeline-date">Internship</p>
+            <h3>Digital Forensics Unit Intern</h3>
+          </div>
+          <ul class="experience-list">
+            <li>Supported forensic imaging workflows and verification steps.</li>
+            <li>Used hashing practices to help confirm evidence integrity.</li>
+            <li>Maintained awareness of chain-of-custody requirements.</li>
+            <li>Reviewed mobile extraction outputs as part of lab processes.</li>
+            <li>Contributed to forensic reporting and organized documentation.</li>
+            <li>Observed professional forensic lab workflows and procedures.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Resume section gives a clear recruiter call-to-action. -->
+      <section class="section resume-section" id="resume">
+        <div class="resume-card">
+          <div>
+            <p class="eyebrow">Resume</p>
+            <h2>Ready for cybersecurity engineering and DFIR opportunities.</h2>
+            <p>
+              A resume download can be connected here when the PDF is available.
+              For now, this section summarizes the strongest hiring signals:
+              UCF graduate education, forensic lab exposure, tooling familiarity,
+              and programming foundations.
+            </p>
+          </div>
+          <a class="button primary-button" href="#contact">Request Resume</a>
+        </div>
+      </section>
+
+      <!-- Contact form is static, with JavaScript feedback for a polished experience. -->
+      <section class="section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect about security, DFIR, or entry-level roles.</h2>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button primary-button" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer closes the page with simple ownership information. -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Dana Bobkova. Cybersecurity and DFIR portfolio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
